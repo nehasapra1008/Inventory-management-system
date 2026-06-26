@@ -1,3 +1,6 @@
+from InventoryManagementSystem import InventoryManagement
+
+obj = InventoryManagement()
 
 while True:
     print("\nInventory Management System")
@@ -11,19 +14,19 @@ while True:
     Choice = input("Enter your choice :")
 
     if Choice == "1":
-        print("Add product")
+        obj.addproduct()
 
     elif Choice == "2":
-        print("Display product")
+        obj.displayproduct()
 
     elif Choice == "3":
-        print("Search product")
+        obj.Searchproduct()
 
     elif Choice == "4":
-        print("Update product quantity")
+        obj.Updateproduct()
 
     elif Choice == "5":
-        print("Delete product")
+        obj.Deleteproduct()
 
     elif Choice == "6":
         print("Exit") 
